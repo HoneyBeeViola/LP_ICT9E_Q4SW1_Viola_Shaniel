@@ -1,0 +1,23 @@
+body {
+    background-color: #f6d187;
+    font-family: Arial, sans-serif;
+}
+
+.login-box {
+    background-color: rgb(246, 241, 200);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.title {
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    background-color: hsla(58, 90%, 64%, 0.997);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #c2f26f;
+}
